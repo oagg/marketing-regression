@@ -1,0 +1,6 @@
+- Se generan **100 observaciones**; 70 se usan para entrenar y 30 para evaluar, sin compartir filas entre particiones.
+- El modelo seleccionado por menor AIC de entrenamiento es **marketing**. Su RMSE de prueba es **0.788**, frente a **0.973** del baseline.
+- Su R² ajustado de entrenamiento es **0.539**. Describe el ajuste; no sustituye la evaluación de prueba.
+- Todos los modelos predicen Ventas. Los coeficientes se interpretan como cambios asociados en ventas por unidad de predictor; en el múltiple, manteniendo los otros predictores constantes.
+- Una pendiente negativa para Beneficio no justifica reducir beneficios. La relación procede de la estructura simulada y no representa una intervención.
+- Antes de recomendar inversión real harían falta datos de costos, temporalidad, validación adicional y un diseño que identifique efectos causales.

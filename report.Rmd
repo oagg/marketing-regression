@@ -1,0 +1,38 @@
+---
+title: "Regresión de ventas y marketing con datos simulados"
+author: "Omar Andrés Gordillo"
+output:
+  html_document:
+    toc: true
+    theme: readable
+    code_folding: show
+---
+
+Comparación de modelos lineales para ventas, manteniendo la misma variable objetivo y una evaluación fuera de la muestra de entrenamiento.
+
+## Método
+
+Generación multivariante reproducible; exploración; regresión simple y múltiple; partición de entrenamiento y prueba; RMSE y MAE frente a una predicción base; intervalos de coeficientes y diagnóstico de residuos.
+
+```{r analysis, include=FALSE}
+source("analysis.R", local = knitr::knit_global())
+```
+
+## Resultados
+
+```{r findings, results='asis', echo=FALSE}
+cat(readLines("results/conclusiones.md", encoding = "UTF-8"), sep = "
+")
+```
+
+```{r figures, echo=FALSE, out.width='100%'}
+knitr::include_graphics(sort(list.files("figures", pattern = "[.]png$", full.names = TRUE)))
+```
+
+## Alcance y límites
+
+Es un caso didáctico con datos simulados, sin moneda ni escala económica real. Las asociaciones se incorporan al generador y no demuestran causalidad ni rentabilidad. La selección de modelos usa AIC de entrenamiento; la prueba se reserva para evaluación y no se usa para escoger el ganador.
+
+## Procedencia
+
+Revisión de `Laboratorios/Laboratorio 5.Rmd` (2023). Se conserva la matriz de covarianzas y las medias del ejercicio docente. Se añade semilla, partición, comparación con baseline y correcciones de interpretación. Se omiten ejemplos ajenos al caso de marketing.

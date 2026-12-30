@@ -1,0 +1,9 @@
+name: marketing-regression-r
+channels:
+  - conda-forge
+dependencies:
+  - r-base=4.4.3
+  - r-ggplot2=4.0.5
+  - r-rmarkdown=2.32
+  - r-knitr=1.52
+  - pandoc=3.15
